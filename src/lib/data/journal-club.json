@@ -1,5 +1,14 @@
 {
-	"upcoming": [],
+	"upcoming": [
+		{
+			"date": "12/11/2026",
+			"speaker": "Gowry Nayar, Stanford University, Altman Lab"
+		},
+		{
+			"date": "TBD",
+			"speaker": "	Khaoula Belahsen, Harvard Medical School (in-person only)"
+		}
+	],
 	"past": [
 		{
 			"date": "10/30/2026",
