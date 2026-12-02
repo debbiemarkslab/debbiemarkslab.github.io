@@ -1,6 +1,30 @@
 [
 	{
 		"year": "2026",
+		"title": "Automated benchmarking with structured variant effect data",
+		"authors": [
+			"Floris J. van der Flier",
+			"Ethan Eschbach",
+			"Karel van der Weg",
+			"Thomas A Hopf",
+			"Cor Zuurmond",
+			"Shu Zhao", 
+			"Prashant Srivastava", 
+			"Sergio Garcia Busto", 
+			"Charles W. J. Pugh", 
+			"Jonathan Frazer", 
+			"Mafalda Dias", 
+			"Daniel Probst", 
+			"Dick de Ridder", 
+			"Pascal Notin", 
+			"Debora S. Marks", 
+			"Henning Redestig"
+		],
+		"venue": "bioRxiv",
+		"href": "https://www.biorxiv.org/content/10.64898/2026.11.27.769673v1"
+	},
+	{
+		"year": "2026",
 		"title": "Dual-graph deconvolution of enzyme fitness: an interpretable framework to identify and explain catalytic modulators",
 		"authors": [
 			"Sergio Garcia Busto",
