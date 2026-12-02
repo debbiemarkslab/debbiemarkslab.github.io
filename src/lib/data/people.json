@@ -300,25 +300,6 @@
 						}
 					]
 				},
-				{
-					"name": "SunJae (Sunny) Lee",
-					"affiliation": "Seoul National University",
-					"image": "/images/461c10fe-b2da-4d2d-9f64--IMG_7662.webp",
-					"bio": [
-						"Sunny is a visiting PhD student in the Interdisciplinary Program in Bioinformatics at Seoul National University, where she is advised by Martin Steinegger. She did her undergraduate studies in Computer Science and Biology, and has a background in software development and data visualization. She is now interested in developing pipelines for viral analysis and applying machine learning to predictive viral forecasting, with a focus on pandemic preparedness and zoonotic spillover. Outside the lab, she loves playing with her cat, drinking coffee, touring cafes, and keeping up with the latest kpop/kdramas."
-					],
-					"embedding": "viral forecasting, pandemic preparedness, software development, animal lover, coffee, cafe, jellycat, kpop, bts/ari/lauv",
-					"links": [
-						{
-							"label": "Email",
-							"href": "mailto:sunjae_lee@hms.harvard.edu"
-						},
-						{
-							"label": "Website",
-							"href": "https://steineggerlab.com/en/authors/sunjaelee/"
-						}
-					]
-				}
 			]
 		},
 		{
@@ -623,6 +604,10 @@
 		{
 			"name": "Sarrah Rose Mikhail Leung",
 			"affiliation": "Berkeley"
+		},
+		{
+			"name": "SunJae (Sunny) Lee",
+			"affiliation": "Seoul National University"
 		},
 		{
 			"name": "Tomás Lio Grudny",
