@@ -1,6 +1,21 @@
 [
 	{
 		"year": "2026",
+		"title": "Evaluating Variant Effect Prediction Across Viruses",
+		"authors": [
+			"Sarah Gurev",
+			"Noor Youssef",
+			"Navami Jain",
+			"Aarushi Mehrotra",
+			"Sarrah Rose Mikhail Leung",
+			"Abigail Jackson",
+			"Debora Marks"
+		],
+		"venue": "Nature Methods",
+		"href": "https://www.nature.com/articles/s41592-026-03256-x"
+	},
+	{
+		"year": "2026",
 		"title": "Automated benchmarking with structured variant effect data",
 		"authors": [
 			"Floris J. van der Flier",
@@ -204,21 +219,6 @@
 		],
 		"venue": "bioRxiv",
 		"href": "https://www.biorxiv.org/content/10.1101/2024.05.15.594261v3"
-	},
-	{
-		"year": "2026",
-		"title": "Evaluating Variant Effect Prediction Across Viruses",
-		"authors": [
-			"Sarah Gurev",
-			"Noor Youssef",
-			"Navami Jain",
-			"Aarushi Mehrotra",
-			"Sarrah Rose Mikhail Leung",
-			"Abigail Jackson",
-			"Debora Marks"
-		],
-		"venue": "bioRxiv",
-		"href": "https://www.biorxiv.org/content/10.1101/2025.08.04.668549v3"
 	},
 	{
 		"year": "2026",
